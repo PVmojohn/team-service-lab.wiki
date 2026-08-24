@@ -5,3 +5,4 @@
 * Wizard
  ## Troubleshooting
 * Common-issues
+* Report
